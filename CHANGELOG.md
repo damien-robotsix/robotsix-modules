@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.1](https://github.com/damien-robotsix/robotsix-modules/compare/v0.6.0...v0.6.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* CI failure: pre_commit in / for https://github.com/astral-sh/ruff-pre-commit, https://github.com/pre-commit/mirrors-mypy, types-pyyaml, https://github.com/zizmorcore/zizmor-pre-commit, https://github.com/abravalheri/validate-pyproject, validate-pyproject-schema-store, mdformat-gfm, https://github.com/DavidAnson/markdownlint-cli2, https://github.com/damien-robotsix/robotsix-standards - Update [#1737826863](https://github.com/damien-robotsix/robotsix-modules/issues/1737826863) on main (20261130T015033Z-ci-failure-pre-commit-in-for-https-githu-a484) ([#377](https://github.com/damien-robotsix/robotsix-modules/issues/377)) ([fb05f73](https://github.com/damien-robotsix/robotsix-modules/commit/fb05f738ba457a63354f810e2ca82df73e7bd24f))
+
 ## [0.6.0](https://github.com/damien-robotsix/robotsix-modules/compare/v0.5.4...v0.6.0) (2026-11-01)
 
 
