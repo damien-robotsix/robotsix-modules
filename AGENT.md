@@ -86,8 +86,11 @@ Any new source or test file must pass all of these gates.
   (`repo: https://github.com/damien-robotsix/robotsix-modules`) rather than
   requiring a `repo: local` / `language: system` setup. Every hook entry in
   `.pre-commit-hooks.yaml` must use `language: python` (not `language: system`).
-- Dogfood: the repo's own `.pre-commit-config.yaml` references the hook via
-  `repo: .` (with `rev: ""`) instead of duplicating it under `repo: local`.
+- Dogfood: the repo's own `.pre-commit-config.yaml` uses a `repo: local`
+  entry (`language: system`) for `validate-module-taxonomy` instead of
+  `repo: .` — Dependabot's pre-commit updater cannot parse a `repo: .`
+  entry and crashes (`Excon::Error::InvalidParameter`). The canonical hook
+  definition stays in `.pre-commit-hooks.yaml` for remote-repo consumers.
 
 ## Docs conventions
 

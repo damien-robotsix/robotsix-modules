@@ -48,10 +48,13 @@ repos:
         language: python
         additional_dependencies: [vulture>=2.16]
         pass_filenames: false
-  - repo: .
-    rev: ""
-    hooks:
       - id: validate-module-taxonomy
+        name: Validate module taxonomy
+        description: Validates docs/modules.yaml against the robotsix JSON Schema
+        entry: robotsix-modules-validate
+        language: system
+        files: ^docs/modules\.ya?ml$
+        types_or: [yaml]
   - repo: https://github.com/abravalheri/validate-pyproject
     rev: v0.25
     hooks:
